@@ -1,0 +1,6 @@
+{
+  "name": "Blank Video Studio Canvas",
+  "description": "Minimal blank workspace pre-configured with FFmpeg, Whisper, yt-dlp, Remotion, and HyperFrames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
